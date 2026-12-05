@@ -39,7 +39,7 @@
                 <tr>
 
                     <td rowspan="4" width="100" align="center">
-  <img src=" 47965E07-E5CA-43E8-83D3-D38FC0D8FC79.jpeg" width="140" height="190">
+  <img src=" 47965E07-E5CA-43E8-83D3-D38FC0D8FC79.jpeg" width="150" height="200">
 
                         
 
